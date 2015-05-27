@@ -12,7 +12,10 @@ This is what you need to run Barry's BlackBox:
 
 1. Download the protocol definition file [pirep.xml](https://raw.githubusercontent.com/barryballantines/BarrysBlackBox/master/src/main/resources/Protocol/pirep.xml) and put it into your flightgear protocol directory at `${FGHOME}/data/Protocol/`
 2. Start Flightgear with the following commandline options:
-   `--httpd=5500 --generic=socket,out,2,localhost,5555,udp,pirep`. If you are using FGRun for starting Flightgear, you can define these parameters in the "Advanced Options" dialog. The port for the httpd server (`--httpd=5500`) is defined in the Network section, the generic protocol can be set in the Input/Output section.
+  
+ `--httpd=5500 --generic=socket,out,2,localhost,5555,udp,pirep`. 
+
+If you are using FGRun for starting Flightgear, you can define these parameters in the "Advanced Options" dialog. The port for the httpd server (`--httpd=5500`) is defined in the Network section, the generic protocol can be set in the Input/Output section.
 
 ## Starting PIREPRecorder
 
