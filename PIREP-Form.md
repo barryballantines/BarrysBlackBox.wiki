@@ -1,8 +1,8 @@
-# Description of the data
+## Description of the data
 
 The PIREP form shows the following information:
 
-## Departure
+### Departure
 
 *   **Airport**
     The closest airport ICAO code.
@@ -14,7 +14,7 @@ The PIREP form shows the following information:
     "Shut-Down". This allows you to load some more fuel during stop-overs. Please note that any decrease of fuel
     (draining or fuel-dump during flight) is recorded as **fuel consumption** 
 
-## Arrival
+### Arrival
 
 *   **Airport**
     The closest airport ICAO code at the moment you press the "Shut-Down" button.
@@ -23,7 +23,7 @@ The PIREP form shows the following information:
 *   **Fuel (lbs)**
     The fuel load in pounds at the moment you pressed "Shut-Down".
 
-## Calculated Data
+### Calculated Data
 
 Calculated data is shown after pressing "Shut-Down".
 
