@@ -17,6 +17,17 @@ This is what you need to run Barry's BlackBox:
 
 If you are using FGRun for starting Flightgear, you can define these parameters in the "Advanced Options" dialog. The port for the httpd server (`--httpd=5500`) is defined in the Network section, the generic protocol can be set in the Input/Output section.
 
+> **Description of the FlightGear Commandline Options**
+> 
+> The option `--httpd=5500` starts the internal FG webserver on port 5500. This server is used by Barry's BlackBox > in order to receive data on "Start" and "Shutdown" and it is also used by the "Parking" panel for relocating the
+> aircraft to the latest stored parking position of the current airport.
+>
+> The option `--generic=socket,out,2,localhost,5555,udp,pirep`option tells FG to send UDP requests twice a second
+> to a UDP server running on localhost and listening on port 5555. The port and host can be changed, if you want 
+> to run your blackbox on separate maschine. The format of the UDP packets is described in
+> the protocol definition file `pirep.xml`, which you need to copy to your FG installation.
+
+ 
 ## Starting PIREPRecorder
 
 1. Double-click the blackbox-<version>.jar or start it from the commandline using the following command `java -jar blackbox-<version>.jar`. (Replace <version> with the version you are using).
