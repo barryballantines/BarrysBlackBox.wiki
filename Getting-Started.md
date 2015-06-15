@@ -10,10 +10,10 @@ This is what you need to run Barry's BlackBox:
 
 ## Preparing FlightGear:
 
-1. Download the protocol definition file [pirep.xml](https://raw.githubusercontent.com/barryballantines/BarrysBlackBox/master/src/main/resources/Protocol/pirep.xml) and put it into your flightgear protocol directory at `${FGHOME}/data/Protocol/`
+1. Download the protocol definition file [blackbox.xml](https://raw.githubusercontent.com/barryballantines/BarrysBlackBox/master/src/main/resources/Protocol/blackbox.xml) and put it into your flightgear protocol directory at `${FGHOME}/data/Protocol/`
 2. Start Flightgear with the following commandline options:
   
- `--httpd=5500 --generic=socket,out,2,localhost,5555,udp,pirep`. 
+ `--httpd=5500 --generic=socket,out,2,localhost,5555,udp,blackbox`. 
 
 If you are using FGRun for starting Flightgear, you can define these parameters in the "Advanced Options" dialog. The port for the httpd server (`--httpd=5500`) is defined in the Network section, the generic protocol can be set in the Input/Output section.
 
@@ -22,10 +22,10 @@ If you are using FGRun for starting Flightgear, you can define these parameters 
 > The option `--httpd=5500` starts the internal FG webserver on port 5500. This server is used by Barry's BlackBox > in order to receive data on "Start" and "Shutdown" and it is also used by the "Parking" panel for relocating the
 > aircraft to the latest stored parking position of the current airport.
 >
-> The option `--generic=socket,out,2,localhost,5555,udp,pirep`option tells FG to send UDP requests twice a second
+> The option `--generic=socket,out,2,localhost,5555,udp,blackbox`option tells FG to send UDP requests twice a second
 > to a UDP server running on localhost and listening on port 5555. The port and host can be changed, if you want 
 > to run your blackbox on separate maschine. The format of the UDP packets is described in
-> the protocol definition file `pirep.xml`, which you need to copy to your FG installation.
+> the protocol definition file `blackbox.xml`, which you need to copy to your FG installation.
 
  
 ## Starting PIREPRecorder
@@ -36,7 +36,7 @@ If you are using FGRun for starting Flightgear, you can define these parameters 
 
 ## Starting your flight
 
-Taxi to a gate, load some passengers and fuel and enter your route in the Flightgear route manager. When ready for engine startup, open the "PIREP Form" tab and press the "Start-Up" button. The ICAO code of your airport, the current time (UTC) and the current fuel level will appear in the Destination column of your PIREP form.
+Taxi to a gate, load some passengers and fuel and enter your route in the Flightgear route manager. When ready for engine startup, open the "Overview" tab and press the "Start-Up" button. The ICAO code of your airport, the current time (UTC) and the current fuel level will appear in the Destination column of your PIREP form.
 
 The recording will start as soon as your aircraft starts moving.
 
@@ -46,4 +46,4 @@ When using the route manager/autopilot in flightgear you can see the progress of
 
 ## Finishing your flight.
 
-After landing at your destination airport taxi to your gate, shutdown your engines and press the "Shut-Down" button on the "PIREP Form". The form will show you the consumed fuel and the flight time as well as the landing rate in feets per minutes.
+After landing at your destination airport taxi to your gate, shutdown your engines and press the "Shut-Down" button on the "Overview" tab. The form will show you the consumed fuel and the flight time as well as the landing rate in feets per minutes.
