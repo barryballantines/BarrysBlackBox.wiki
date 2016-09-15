@@ -28,7 +28,7 @@ If you are using FGRun for starting Flightgear, you can define these parameters 
 > the protocol definition file `blackbox.xml`, which you need to copy to your FG installation.
 
  
-## Starting PIREPRecorder
+## Starting Barry's Blackbox
 
 1. Double-click the blackbox-<version>.jar or start it from the commandline using the following command `java -jar blackbox-<version>.jar`. (Replace <version> with the version you are using).
 2. Open the 'Configuration' tab and press the "Test Connection" button in the Flightgear HTTPD section. If your Flightgear is running, you should see a green "Connection successful" message. If not, check your Flightgear configuration.
